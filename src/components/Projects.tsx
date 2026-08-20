@@ -23,6 +23,21 @@ const Projects = () => {
         />
 
         <ProjectCard
+          title="SteamSync"
+          description="A work-in-progress Steam web application for comparing game libraries with friends, discovering shared games, and exploring playtime-based recommendations. Currently building the core interface and functionality, with Steam API integration and account-linked user data planned."
+          technologies={[
+            "React",
+            "TypeScript",
+            "Chakra UI",
+            "Node.js",
+            "Express",
+            "PostgreSQL",
+            "Steam Web API",
+          ]}
+          github="https://github.com/Bando249/SteamSync"
+        />
+
+        <ProjectCard
           title="Pizza Ordering Website"
           description="A full-stack restaurant ordering website developed as part of an Agile Scrum team, featuring user authentication, menu browsing, order tracking, and administrative functionality."
           technologies={[

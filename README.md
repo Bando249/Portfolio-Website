@@ -1,75 +1,95 @@
-# React + TypeScript + Vite
+# Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal software engineering portfolio built to showcase my projects, technical skills, and ongoing development work.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio serves as a central place to highlight the software projects I've built while developing my skills as a software engineer.
 
-## React Compiler
+The site includes:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Featured software and machine learning projects
+- Technologies and tools I've worked with
+- Links to project source code
+- GitHub activity
+- Contact information
+- Responsive layouts for desktop and mobile
 
-## Expanding the ESLint configuration
+## Built With
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React
+- TypeScript
+- Vite
+- Chakra UI
+- React Icons
+- CSS
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Featured Projects
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Remote Repository
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+A multithreaded C++ client-server application for file storage and transfer using TCP/UDP networking, SQLite authentication, persistent file storage, and activity logging.
 
+### SteamSync
+
+A work-in-progress Steam web application for comparing game libraries with friends, discovering shared games, and exploring playtime-based recommendations. Built with React and TypeScript, with Steam API integration and account-linked user data planned.
+
+### Pizza Ordering Website
+
+A full-stack restaurant ordering website developed as part of an Agile Scrum team. The application includes user authentication, menu browsing, order tracking, and administrative functionality.
+
+### Titanic Survivability Predictor
+
+A machine learning project using logistic regression to classify passenger survivability and K-Means clustering to explore passenger groupings, with PCA used for visualization.
+
+### Credit Card Fraud Detection
+
+A machine learning classification project comparing Random Forest, Logistic Regression, and Gradient Boosting models for detecting fraudulent transactions, including preprocessing, cross-validation, ROC-AUC evaluation, and feature importance analysis.
+
+## Running Locally
+
+Clone the repository:
+
+```bash id="gbpnrr"
+git clone https://github.com/Bando249/Portfolio-Website.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Navigate into the project:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash id="v4z7tg"
+cd Portfolio-Website
 ```
+
+Install dependencies:
+
+```bash id="rzz8wo"
+npm install
+```
+
+Start the development server:
+
+```bash id="t85ubq"
+npm run dev
+```
+
+## Production Build
+
+Create a production build:
+
+```bash id="5dnq8b"
+npm run build
+```
+
+Preview the production build locally:
+
+```bash id="tixoqx"
+npm run preview
+```
+
+## Deployment
+
+The portfolio is built with Vite and automatically deployed to GitHub Pages using GitHub Actions whenever changes are pushed to the `main` branch.
+
+## Status
+
+This portfolio is actively maintained as I continue building projects, learning new technologies, and expanding my software engineering experience.
