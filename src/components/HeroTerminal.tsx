@@ -1,5 +1,5 @@
 import { Box, HStack, Text, VStack } from "@chakra-ui/react";
-
+import "./HeroTerminal.css";
 const HeroTerminal = () => {
   return (
     <Box
@@ -10,28 +10,29 @@ const HeroTerminal = () => {
       overflow="hidden"
       boxShadow="xl"
       fontFamily="monospace"
-      maxW="500px"
+      maxW="625px"
       w="100%"
+      mx={{ base: "auto", lg: 0 }}
     >
       <HStack
-        px={4}
-        h="40px"
+        px={5}
+        h="48px"
         borderBottom="1px solid"
         borderColor="gray.800"
         justify="space-between"
       >
         <HStack gap={2}>
-          <Text color="gray.300" fontSize="sm">
+          <Text color="gray.300" fontSize="md">
             &gt;_
           </Text>
-          <Text color="gray.300" fontSize="sm">
+          <Text color="gray.300" fontSize="md">
             Terminal
           </Text>
         </HStack>
 
         <HStack gap={0} h="100%">
           <Box
-            px={4}
+            px={5}
             h="100%"
             display="flex"
             alignItems="center"
@@ -39,11 +40,11 @@ const HeroTerminal = () => {
             cursor="pointer"
             _hover={{ bg: "gray.700" }}
           >
-            <Text fontSize="md">─</Text>
+            <Text fontSize="lg">─</Text>
           </Box>
 
           <Box
-            px={4}
+            px={5}
             h="100%"
             display="flex"
             alignItems="center"
@@ -51,11 +52,11 @@ const HeroTerminal = () => {
             cursor="pointer"
             _hover={{ bg: "gray.700" }}
           >
-            <Text fontSize="md">□</Text>
+            <Text fontSize="lg">□</Text>
           </Box>
 
           <Box
-            px={4}
+            px={5}
             h="100%"
             display="flex"
             alignItems="center"
@@ -63,12 +64,12 @@ const HeroTerminal = () => {
             cursor="pointer"
             _hover={{ bg: "red.600" }}
           >
-            <Text fontSize="md">×</Text>
+            <Text fontSize="lg">×</Text>
           </Box>
         </HStack>
       </HStack>
 
-      <VStack align="start" gap={3} p={5}>
+      <VStack align="start" gap={4} p={7} fontSize="lg">
         <Text color="gray.400">
           <Text as="span" color="green.300">
             $
@@ -96,7 +97,12 @@ const HeroTerminal = () => {
           status
         </Text>
 
-        <Text color="white">Building projects and sharpening my skills_</Text>
+        <Text color="white">
+          Building projects and sharpening my skills
+          <Text as="span" className="terminal-cursor">
+            _
+          </Text>
+        </Text>
       </VStack>
     </Box>
   );

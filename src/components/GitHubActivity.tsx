@@ -47,7 +47,7 @@ const GitHubActivity = () => {
       : "N/A";
 
   return (
-    <HStack gap={3} mt={3} color="gray.500" fontSize="sm" flexWrap="wrap">
+    <HStack gap={3} mt={3} color="gray.500" fontSize="md" flexWrap="wrap">
       <FaGithub />
 
       <Text fontWeight="medium" color="gray.400">

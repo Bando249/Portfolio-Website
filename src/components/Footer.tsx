@@ -3,17 +3,17 @@ import { Box, HStack, Text } from "@chakra-ui/react";
 const Footer = () => {
   return (
     <Box
-      maxW="1200px"
+      maxW="1500px"
       mx="auto"
       px={8}
-      py={6}
+      py={8}
       borderTop="1px solid"
       borderColor="gray.800"
     >
       <HStack
         justify="space-between"
         color="gray.500"
-        fontSize="sm"
+        fontSize="md"
         flexWrap="wrap"
       >
         <Text>© 2026 Brandon Hite</Text>

@@ -3,19 +3,25 @@ import ProjectCard from "./ProjectCard";
 
 const Projects = () => {
   return (
-    <Box id="projects" maxW="1200px" mx="auto" px={8} py={24}>
-      <VStack gap={3} textAlign="center" mb={12}>
-        <Heading>Featured Projects</Heading>
+    <Box id="projects" maxW="1500px" mx="auto" px={8} py={28}>
+      <VStack gap={4} textAlign="center" mb={16}>
+        <Heading fontSize={{ base: "4xl", md: "5xl" }}>
+          Featured Projects
+        </Heading>
 
-        <Text color="gray.400">A few things I've built and worked on.</Text>
+        <Text fontSize="xl" color="gray.400">
+          A few things I've built and worked on.
+        </Text>
       </VStack>
-      <VStack gap={8} align="stretch">
+
+      <VStack gap={12} align="stretch">
         <ProjectCard
           title="Remote Repository"
           description="A multithreaded C++ client-server application for secure file storage and transfer, using TCP/UDP networking, SQLite authentication, and persistent activity logging."
           technologies={["C++", "TCP/UDP", "Multithreading", "SQLite", "CMake"]}
           github="https://github.com/Bando249/Server-Client_Project"
         />
+
         <ProjectCard
           title="Pizza Ordering Website"
           description="A full-stack restaurant ordering website developed as part of an Agile Scrum team, featuring user authentication, menu browsing, order tracking, and administrative functionality."
